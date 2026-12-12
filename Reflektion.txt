@@ -1,0 +1,6 @@
+I det här programmet så använder vi en array med 31 dagar för att representera de 31 dagarna i Maj. En fördel med att använda en array för detta är för att
+det gör det enkelt att komma åt en temperatur för en specifik dag genom att använda den dagens index. 
+En nackdel med arrayer dock är att de har en bestämd storlek. Om vi skulle t ex analysera flera månader eller lägga till flera dagar så hade vi behövt
+göra arrayen större och kopiera över datan och sen även ändra de delar i koden som är anpassade för just Maj.
+En möjlig lösning på det skulle kunna vara att använda en List istället för en array. En list har möjligtheten att ändra storlek medans programmet kör
+vilket för den mer flexibel eller "dynamisk" istället för att vara fast bestämd som arrayen.
